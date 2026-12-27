@@ -12,4 +12,5 @@ jobs:
         with: { gradle-version: '8.13' }
       - run: gradle :app:assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: HyperCards-apk, path: app/build/outputs/apk/debug/*.apk 
+        with: { name: HyperCards-apk, path: app/build/outputs/apk/debug/*.apk }
+        
